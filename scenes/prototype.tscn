@@ -1,0 +1,67 @@
+[gd_scene load_steps=11 format=3 uid="uid://b6tf5cpi4y130"]
+
+[ext_resource type="Texture2D" uid="uid://bf8v66j3kawul" path="res://art/texture_01.png" id="1_0kjk5"]
+[ext_resource type="PackedScene" uid="uid://bs2jm62cmkbrk" path="res://addons/instant-realistic-light/light_scene.tscn" id="1_qgrkf"]
+[ext_resource type="PackedScene" uid="uid://c3py55utxeey5" path="res://scenes/player.tscn" id="3_g7apl"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_csm72"]
+albedo_texture = ExtResource("1_0kjk5")
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_jwqh6"]
+size = Vector3(10, 1, 100)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hp6wd"]
+size = Vector3(10, 1, 100)
+
+[sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_gn88m"]
+ground_color = Color(0, 0, 0, 1)
+
+[sub_resource type="Sky" id="Sky_tyhie"]
+sky_material = SubResource("PhysicalSkyMaterial_gn88m")
+radiance_size = 2
+
+[sub_resource type="Environment" id="Environment_f8w8m"]
+background_mode = 2
+background_intensity = 100000.0
+sky = SubResource("Sky_tyhie")
+tonemap_mode = 3
+tonemap_white = 8.0
+ssao_enabled = true
+ssao_detail = 2.0
+sdfgi_enabled = true
+sdfgi_bounce_feedback = 0.9
+glow_normalized = true
+glow_bloom = 0.2
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.01
+volumetric_fog_gi_inject = 1.14
+volumetric_fog_anisotropy = 0.7
+volumetric_fog_sky_affect = 0.295
+adjustment_saturation = 1.17
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_qo5hu"]
+exposure_multiplier = 3.069
+auto_exposure_scale = 0.22
+auto_exposure_speed = 0.8
+dof_blur_far_distance = 1.44
+dof_blur_near_distance = 0.01
+auto_exposure_min_sensitivity = 8.01
+
+[node name="prototype" type="Node3D"]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D"]
+material_override = SubResource("StandardMaterial3D_csm72")
+mesh = SubResource("BoxMesh_jwqh6")
+skeleton = NodePath("../..")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+shape = SubResource("BoxShape3D_hp6wd")
+
+[node name="WorldEnvironment" parent="." instance=ExtResource("1_qgrkf")]
+environment = SubResource("Environment_f8w8m")
+camera_attributes = SubResource("CameraAttributesPractical_qo5hu")
+
+[node name="player" parent="." instance=ExtResource("3_g7apl")]

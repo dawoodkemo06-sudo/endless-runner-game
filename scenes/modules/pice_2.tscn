@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3 uid="uid://cbhxfdvaagq8u"]
+
+[ext_resource type="Script" path="res://screpts/pice.gd" id="1_t1wws"]
+[ext_resource type="PackedScene" uid="uid://d4ev37uf76o2q" path="res://art/pices/2.gltf" id="1_wqar7"]
+[ext_resource type="PackedScene" uid="uid://cq0nker0qmdcy" path="res://scenes/coin.tscn" id="3_c3ja6"]
+
+[node name="pice_2" type="Node3D"]
+script = ExtResource("1_t1wws")
+
+[node name="2" parent="." instance=ExtResource("1_wqar7")]
+
+[node name="Coin" parent="." instance=ExtResource("3_c3ja6")]
+transform = Transform3D(5.5, 0, 0, 0, 5.5, 0, 0, 0, 5.5, -16.7999, 0, -0.332763)
+
+[node name="Coin2" parent="." instance=ExtResource("3_c3ja6")]
+transform = Transform3D(5.5, 0, 0, 0, 5.5, 0, 0, 0, 5.5, -15.0726, 0, -0.332763)
+
+[node name="Coin3" parent="." instance=ExtResource("3_c3ja6")]
+transform = Transform3D(5.5, 0, 0, 0, 5.5, 0, 0, 0, 5.5, -12.71, 0, -0.332763)
+
+[node name="Coin4" parent="." instance=ExtResource("3_c3ja6")]
+transform = Transform3D(5.5, 0, 0, 0, 5.5, 0, 0, 0, 5.5, -9.26825, 0, -0.332763)
+
+[node name="Coin5" parent="." instance=ExtResource("3_c3ja6")]
+transform = Transform3D(5.5, 0, 0, 0, 5.5, 0, 0, 0, 5.5, -5.24389, 0, -0.332763)

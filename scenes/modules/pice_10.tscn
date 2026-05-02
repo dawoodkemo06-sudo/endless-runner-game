@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://nn23eg2d4uie"]
+
+[ext_resource type="Script" path="res://screpts/pice.gd" id="1_vk2sq"]
+[ext_resource type="PackedScene" uid="uid://cec5fdajhgwhw" path="res://art/pices/10.gltf" id="2_hsj2t"]
+
+[node name="pice_2" type="Node3D"]
+script = ExtResource("1_vk2sq")
+
+[node name="10" parent="." instance=ExtResource("2_hsj2t")]
