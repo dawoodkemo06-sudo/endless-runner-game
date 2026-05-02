@@ -1,11 +1,25 @@
-# Instant Realistic Light
+# Endless Runner Game
+
+مشروع لعبة Endless Runner باستخدام Godot Engine  
+الطالب: كريم مصطفي صلاح ابراهيم علي داوود  # Endless Runner Game
+
+مشروع لعبة Endless Runner باستخدام Godot Engine  
+الطالب: كريم مصطفي صلاح ابراهيم علي داوود  
+
+## وصف المشروع
+اللعبة عبارة عن عداء لا نهائي (Endless Runner) حيث يتحرك اللاعب ويتجنب العقبات.  
+تم تطوير المشروع باستخدام Godot مع تنظيم الملفات في مجلدات (scenes, scripts, art).  
+
+## ملاحظات
+- هذا المشروع مرفوع على GitHub للمراجعة الأكاديمية.  
+- جميع الملفات والكود متاحين هنا.  
 
 
-A very simple Godot Engine Plugin to get realistic lights on your 3D Scene
-Use free, its free and open source (no atribution needed)
+## وصف المشروع
+اللعبة عبارة عن عداء لا نهائي (Endless Runner) حيث يتحرك اللاعب ويتجنب العقبات.  
+تم تطوير المشروع باستخدام Godot مع تنظيم الملفات في مجلدات (scenes, scripts, art).  
 
-
-# Instructions
-1. Save this repo content on ``/Path/Addons/realisticlight``
-2. Enable addon on project settings in addon tab
-3. Open your scene ``.tscn`` and press "Instant Realistic Light" Button and enjoy!
+## ملاحظات
+- هذا المشروع مرفوع على GitHub للمراجعة الأكاديمية.  
+- جميع الملفات والكود متاحين هنا.  
+y!
